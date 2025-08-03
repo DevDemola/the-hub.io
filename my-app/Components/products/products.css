@@ -1,0 +1,62 @@
+.oga {
+  background-color: #f5f7fa;
+}
+
+.engineer {
+  /* background: #f5f7fa; */
+  display: flex;
+  /* gap: 60px; */
+  margin-bottom: 32px;
+  margin-left: 50px;
+  font-size: 25px;
+  color: #1f2430;
+  font-weight: 300px;
+}
+.span {
+  margin-top: 20px;
+  color: #3923ad;
+  margin-left: 10px;
+  padding-top: 10px;
+  font-size: 15px;
+}
+.Engineerjobs {
+  margin-left: 70px;
+  gap: 10px;
+  /* font-size: 40px; */
+}
+.jobs {
+  display: flex;
+  gap: 20px;
+  /* background-color: red; */
+  width: 1000px;
+  height: 80px;
+  margin-left: 40px;
+  align-items: center;
+  /* border-radius: 12px; */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+}
+.jobs:hover {
+  transition: all 0.2s ease-in-out;
+  transition-delay: 0s;
+}
+.jobs img {
+  width: 40px;
+  height: 30px;
+}
+.jobs h1 {
+  font-size: 20px;
+  /* margin-bottom: 40px; */
+  font-weight: -100px;
+}
+.a {
+  margin-left: 30px;
+}
+.b span {
+  font-size: 15px;
+  margin-top: 60px;
+  font-weight: 200px;
+}
+.a {
+  height: -80px;
+}
